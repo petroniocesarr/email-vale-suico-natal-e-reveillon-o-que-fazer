@@ -70,7 +70,7 @@ B = f"color:{AZUL};"
 
 texto_principal = f'''<h1 style="margin:0 0 22px 0;font-family:{FF};font-weight:900;font-size:30px;line-height:1.15;color:{AZUL};">Ho, Ho, Ho:<br><span style="color:{CIANO};">fazer as malas,&nbsp;claro!</span></h1>
                   <p style="{P}">Depois de distribuir presentes e tornar mais especial o Natal de todo mundo, chegarão os dias que você fez por merecer: relaxar em <strong style="{B}">17 piscinas quentes</strong> e pegar aquele bronze perfeito para arrasar no Réveillon.</p>
-                  <p style="{P}">Aliás, você até resolva dar uma esticadinha no Vale e ver o ano novo chegando com <strong style="color:{AZUL};">show de fogos na piscina ondas</strong>.</p>
+                  <p style="{P}">Aliás, talvez você até resolva dar uma esticadinha no Vale e ver o ano novo chegando com <strong style="color:{AZUL};">show de fogos na piscina ondas</strong>.</p>
                   <div style="height:14px;line-height:14px;font-size:0;">&nbsp;</div>
                   {par_botoes('Reserve online 24 horas', HOTEL + 'reserve_online_24h', 'Reserve com o time do Vale', WHATS)}'''
 
